@@ -12,11 +12,11 @@ This repository contains the C++ implementation and experimental framework for C
 ## 2. Implemented Algorithms
 The project implements the four required algorithms plus two additional chosen algorithms:
 
-1.  [cite_start]**Counting Sort** (Non-Stable) [cite: 5, 10]
-2.  [cite_start]**Counting Sort** (Stable) [cite: 5, 50]
-3.  [cite_start]**LSD Radix Sort** [cite: 6, 98] (Relies on Stable Counting Sort helper)
-4.  [cite_start]**Bucket Sort** [cite: 7, 160]
-5.  [cite_start]**Pigeonhole Sort** [cite: 7, 211]
+1.  **Counting Sort** (Non-Stable) 
+2.  **Counting Sort** (Stable)
+3.  **LSD Radix Sort**  (Relies on Stable Counting Sort helper)
+4.  **Bucket Sort** 
+5.  **Pigeonhole Sort** 
 
 ## 3. How to Compile and Run
 
