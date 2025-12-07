@@ -6,8 +6,8 @@ Implementation and analysis of non-comparison sorting algorithms (Counting Sort,
 This repository contains the C++ implementation and experimental framework for CS250: Data Structures and Algorithms - Assignment 3. The focus is on non-comparison sorting techniques, and all implementations rely strictly on **dynamic arrays** (`new int[]`) instead of `std::vector`.
 
 ## 1. Group Information
-* **Student 1 Name:** [Your Name]
-* **Student 2 Name:** [Partner's Name]
+* **Student 1 Name:** Iqra Nisar
+* **Student 2 Name:** Aneeqa Zahid
 
 ## 2. Implemented Algorithms
 The project implements the four required algorithms plus two additional chosen algorithms:
@@ -47,4 +47,4 @@ The project is contained within a single source file, `main.cpp`, which includes
 * `report.pdf`: The final report containing explanations, detailed analysis, and comparison results (to be uploaded separately).
 
 ---
-*Note: To perform the full analysis, you must modify the `main()` function in `main.cpp` to include test cases for Sorted Input and Duplicate-heavy Input.*
+
